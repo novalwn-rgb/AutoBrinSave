@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value>//label[contains(text(), 'Pilih lokasi baru')]/following-sibling::div//input</value>
+         <value>(//div[@role='combobox']/input)[3]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -18,7 +18,7 @@
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//label[contains(text(), 'Pilih lokasi baru')]/following-sibling::div//input</value>
-      <webElementGuid>ef737b9e-bb27-404c-b32d-4da94e40b344</webElementGuid>
+      <value>(//div[@role='combobox']/input)[3]</value>
+      <webElementGuid>75e1720e-810c-4392-b244-7de734f084cf</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

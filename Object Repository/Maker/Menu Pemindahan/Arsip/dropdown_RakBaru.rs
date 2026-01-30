@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value>//label[contains(text(), 'Pilih rak baru')]/following-sibling::div//input</value>
+         <value>//ng-select[@id='selectNewShelf']//input</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -18,7 +18,7 @@
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//label[contains(text(), 'Pilih rak baru')]/following-sibling::div//input</value>
-      <webElementGuid>d9197076-2ff5-4e42-86e2-56e7eb2344c0</webElementGuid>
+      <value>//ng-select[@id='selectNewShelf']//input</value>
+      <webElementGuid>c59aab21-6c05-4715-97c0-11a95142d486</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

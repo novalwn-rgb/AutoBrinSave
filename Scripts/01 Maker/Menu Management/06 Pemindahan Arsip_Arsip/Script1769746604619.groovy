@@ -54,6 +54,8 @@ WebUI.setText(findTestObject('Maker/Menu Pemindahan/Arsip/dropdown_AlasanPindah'
 
 WebUI.sendKeys(findTestObject('Maker/Menu Pemindahan/Arsip/dropdown_AlasanPindah'), Keys.chord(Keys.ENTER))
 
+WebUI.click(findTestObject('Maker/Menu Pemindahan/Arsip/dropdown_LokasiBaru'))
+
 WebUI.setText(findTestObject('Maker/Menu Pemindahan/Arsip/dropdown_LokasiBaru'), 'Budi Luhur')
 
 WebUI.sendKeys(findTestObject('Maker/Menu Pemindahan/Arsip/dropdown_LokasiBaru'), Keys.chord(Keys.ENTER))
