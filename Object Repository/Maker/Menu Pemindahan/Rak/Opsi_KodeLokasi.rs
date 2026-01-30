@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Opsi_KodeLokasi</name>
+   <tag></tag>
+   <elementGuidId>9a084719-0fd4-48f1-bd25-62cbb621c485</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-dropdown-panel//div[@role='option'][57]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel//div[@role='option'][57]</value>
+      <webElementGuid>e62cfc1a-36d0-4b68-b22b-0fcdfe227fb2</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

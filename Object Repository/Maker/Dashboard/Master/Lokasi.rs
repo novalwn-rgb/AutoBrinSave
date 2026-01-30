@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Lokasi</name>
+   <tag></tag>
+   <elementGuidId>87ffef5f-4ff3-4fb5-816d-7d7410f72c77</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//label[text()='Master']/following-sibling::ul//a[text()='Lokasi']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//label[text()='Master']/following-sibling::ul//a[text()='Lokasi']</value>
+      <webElementGuid>1db26395-c69c-474e-b5ab-273ea4b04cff</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

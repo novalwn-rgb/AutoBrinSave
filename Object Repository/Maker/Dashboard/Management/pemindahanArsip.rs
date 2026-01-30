@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>pemindahanArsip</name>
+   <tag></tag>
+   <elementGuidId>0bcbd75b-ad08-4bdc-98c6-12d8a02150eb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//label[text()='Pemindahan']/following-sibling::ul//a[text()='Arsip']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//label[text()='Pemindahan']/following-sibling::ul//a[text()='Arsip']</value>
+      <webElementGuid>ad5d2edb-49db-48d4-984b-fb4176af634a</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>BtnTambah</name>
+   <tag></tag>
+   <elementGuidId>b99e3415-c536-4e5e-9f96-97f12e0e21c4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@value='Tambah']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@value='Tambah']</value>
+      <webElementGuid>7860cda7-6960-4971-b740-e82ddc6bb2d6</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

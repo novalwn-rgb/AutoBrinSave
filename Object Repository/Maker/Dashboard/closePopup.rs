@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>closePopup</name>
+   <tag></tag>
+   <elementGuidId>978a8263-2807-4050-8ca7-57c0a6b89cac</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id='buttonNotificationClose']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id='buttonNotificationClose']</value>
+      <webElementGuid>2c0b42d1-ce52-4ac0-b78b-071139ff883d</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

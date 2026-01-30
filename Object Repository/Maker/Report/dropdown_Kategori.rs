@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdown_Kategori</name>
+   <tag></tag>
+   <elementGuidId>c7332d8c-f48c-4074-bf36-d8bfb665ff73</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-select[@name='Category']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-select[@name='Category']</value>
+      <webElementGuid>73a67932-4718-4c0e-a925-b2f2fc9a50d0</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

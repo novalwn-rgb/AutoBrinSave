@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Rak</name>
+   <tag></tag>
+   <elementGuidId>94448716-9f14-4edb-9c47-6e16c36e6491</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//label[text()='Master']/following-sibling::ul//a[text()='Rak']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//label[text()='Master']/following-sibling::ul//a[text()='Rak']</value>
+      <webElementGuid>a9852cef-40f6-4b7e-bcad-21f73c04fd1b</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

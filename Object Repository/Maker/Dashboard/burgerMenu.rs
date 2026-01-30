@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>burgerMenu</name>
+   <tag></tag>
+   <elementGuidId>038a9f8f-849b-48b4-9619-68cb898119f7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@id='buttonNavigation']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='buttonNavigation']</value>
+      <webElementGuid>008bec30-d0d1-4bef-8556-9d1c7967d17f</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

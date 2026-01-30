@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>BtnSimpan</name>
+   <tag></tag>
+   <elementGuidId>cb5c6125-e12f-43e1-814b-12a5f7ffd673</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@name='buttonInsert']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@name='buttonInsert']</value>
+      <webElementGuid>7346ddf8-bccc-4c9b-848f-c035534b2357</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

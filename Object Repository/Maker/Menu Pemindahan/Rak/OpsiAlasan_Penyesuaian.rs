@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>OpsiAlasan_Penyesuaian</name>
+   <tag></tag>
+   <elementGuidId>a2acaf14-bf3f-480b-980b-b1eed4577e07</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-dropdown-panel//span[text()='Penyesuaian']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel//span[text()='Penyesuaian']</value>
+      <webElementGuid>f88aead7-1f70-4794-a88f-ed43cc3b8da9</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

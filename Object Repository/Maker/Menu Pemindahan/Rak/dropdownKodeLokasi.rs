@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdownKodeLokasi</name>
+   <tag></tag>
+   <elementGuidId>d3e260d5-e520-43ec-99a0-0dd507e2f760</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-select//input[@type='text']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-select//input[@type='text']</value>
+      <webElementGuid>f38c2a5e-2186-418c-b032-4ce1b6f4f443</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

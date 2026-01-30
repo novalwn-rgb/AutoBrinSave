@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdown_AlasanPindah</name>
+   <tag></tag>
+   <elementGuidId>c40141bd-6f8f-4365-bf2c-b5af71d29fc4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-select[@name='Reason']//input</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-select[@name='Reason']//input</value>
+      <webElementGuid>8799a2ed-af1d-4fd9-9bf3-c399571b29f9</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

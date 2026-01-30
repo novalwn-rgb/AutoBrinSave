@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>simpanYes</name>
+   <tag></tag>
+   <elementGuidId>ea2eab22-4915-41e6-82de-547b9cb3ee68</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@id='radioSaveHardCopyYes']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='radioSaveHardCopyYes']</value>
+      <webElementGuid>cd27d3e3-d9a7-4240-8362-0c1ad401cdce</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

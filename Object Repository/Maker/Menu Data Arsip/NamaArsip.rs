@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>NamaArsip</name>
+   <tag></tag>
+   <elementGuidId>880e9002-b48d-4b89-a4cc-2f6d36b467dd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@id='textArchiveName']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='textArchiveName']</value>
+      <webElementGuid>793332a5-2311-4ad3-b028-a9c6cace9624</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

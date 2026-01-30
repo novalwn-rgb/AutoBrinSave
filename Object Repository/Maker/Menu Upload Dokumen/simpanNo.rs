@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>simpanNo</name>
+   <tag></tag>
+   <elementGuidId>8af38a3a-d0a5-41db-97f0-1b857bb261a8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@id='radioSaveHardCopyNo']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='radioSaveHardCopyNo']</value>
+      <webElementGuid>c558ca54-4e84-4c4a-b1fb-771c3fa0cda9</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

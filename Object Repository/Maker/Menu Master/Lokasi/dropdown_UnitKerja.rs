@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdown_UnitKerja</name>
+   <tag></tag>
+   <elementGuidId>d82907bd-23f9-4d64-a61c-6d8bd9d0e8c7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-select//input[@type='text']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-select//input[@type='text']</value>
+      <webElementGuid>aa46dd05-a8f6-4749-8f4d-05e09f34428b</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Input_NamaRak</name>
+   <tag></tag>
+   <elementGuidId>c9aff7d3-8904-44c3-8fa9-16bb39558797</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@id='textShelfName']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='textShelfName']</value>
+      <webElementGuid>7dec7f78-d4d1-44a4-bb0b-ad90f9c41fda</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

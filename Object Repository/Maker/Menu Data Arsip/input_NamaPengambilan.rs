@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_NamaPengambilan</name>
+   <tag></tag>
+   <elementGuidId>53b73746-7a9f-4b32-be1b-a4b05c454d4f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@id='textBorrowerName']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='textBorrowerName']</value>
+      <webElementGuid>50eca509-4f89-493a-8ce5-1b2e95933a62</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

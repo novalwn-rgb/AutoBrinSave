@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>pemindahanRak</name>
+   <tag></tag>
+   <elementGuidId>7bfc6c37-566a-4b53-ba36-8f4d18f0dd79</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//label[text()='Pemindahan']/following-sibling::ul//a[text()='Rak']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//label[text()='Pemindahan']/following-sibling::ul//a[text()='Rak']</value>
+      <webElementGuid>49c5a84f-2bda-49b2-8f72-ef571fe25608</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

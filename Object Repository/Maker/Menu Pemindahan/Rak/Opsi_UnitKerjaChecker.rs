@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Opsi_UnitKerjaChecker</name>
+   <tag></tag>
+   <elementGuidId>28b976f9-301c-4520-9ce5-b7118592b2d1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-dropdown-panel//span[text()='BrinsaveLogisticChecker']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel//span[text()='BrinsaveLogisticChecker']</value>
+      <webElementGuid>8536e9cc-444d-4a77-b2cf-0373be3ac861</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

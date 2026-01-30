@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Opsi_UnitKerjaSigner</name>
+   <tag></tag>
+   <elementGuidId>e440d78f-9247-4138-b1df-3217ac2cb773</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//ng-dropdown-panel//span[text()='BrinsaveLogisticSigner']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ng-dropdown-panel//span[text()='BrinsaveLogisticSigner']</value>
+      <webElementGuid>18fdfb2b-38ca-4b3a-aa56-a31c5f70bb56</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
