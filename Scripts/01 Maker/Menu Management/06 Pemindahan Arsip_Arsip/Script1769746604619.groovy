@@ -82,3 +82,5 @@ WebUI.acceptAlert()
 
 WebUI.closeBrowser()
 
+WebUI.openBrowser('')
+
