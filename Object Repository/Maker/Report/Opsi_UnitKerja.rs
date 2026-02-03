@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value>//ng-dropdown-panel//span[text()='Pilih Semua']</value>
+         <value>//select[@id='selectWorkingUnit']/option[normalize-space()='Pilih Semua']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -18,7 +18,7 @@
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//ng-dropdown-panel//span[text()='Pilih Semua']</value>
-      <webElementGuid>ca4dc7a4-557b-444c-a56b-01056eca154c</webElementGuid>
+      <value>//select[@id='selectWorkingUnit']/option[normalize-space()='Pilih Semua']</value>
+      <webElementGuid>244f1d13-5fb0-4547-aca2-49dea98c1118</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

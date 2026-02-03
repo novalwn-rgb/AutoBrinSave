@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>01 Pemindahan Rak</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cf55269b-c7d2-4e60-8f2b-5bfbcfb13544</testCaseGuid>
+</TestCaseEntity>

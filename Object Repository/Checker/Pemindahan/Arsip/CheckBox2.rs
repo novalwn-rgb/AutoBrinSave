@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>CheckBox2</name>
+   <tag></tag>
+   <elementGuidId>668cc182-0deb-450b-b841-61a5c0841207</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>(//table//tr/td[last()]//label)[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>(//table//tr/td[last()]//label)[2]</value>
+      <webElementGuid>292890b6-0c2f-4936-a8b7-d7175c545451</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

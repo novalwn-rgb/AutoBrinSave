@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value>//div[contains(@class, 'ng-placeholder') and text()='Pilih unit kerja']</value>
+         <value>//select[@id='selectWorkingUnit']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -18,7 +18,7 @@
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//div[contains(@class, 'ng-placeholder') and text()='Pilih unit kerja']</value>
-      <webElementGuid>4bf139e2-5846-44cb-8674-54b01ca1a4cb</webElementGuid>
+      <value>//select[@id='selectWorkingUnit']</value>
+      <webElementGuid>a29736b2-56c2-4ff0-b07c-9b7f7f3fb2fe</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

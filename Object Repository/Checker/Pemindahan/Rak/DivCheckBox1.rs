@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>DivCheckBox1</name>
+   <tag></tag>
+   <elementGuidId>5128e630-60f7-4d13-9ac1-6a59f6522fbe</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='divMainDashboard']/div/table/tbody/tr/td[7]/div/label/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.DivCheckBox</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;1 Rak BDG BDG Gudang Dokumen Brins Mampang 29 January 2026 Kesalahan Manusia&quot;i] >> div >> nth=2</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>3b4ceb27-aa54-481c-a428-4fcd2af550e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>DivCheckBox</value>
+      <webElementGuid>781c9a2e-8d30-4787-97d9-e84db7cb1ce0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;divMainDashboard&quot;)/div[@class=&quot;DivTableContainer&quot;]/table[1]/tbody[1]/tr[@class=&quot;ng-star-inserted&quot;]/td[@class=&quot;TableDataCenter ng-star-inserted&quot;]/div[@class=&quot;DivFormButtonContainer&quot;]/label[1]/div[@class=&quot;DivCheckBoxContainer&quot;]/div[@class=&quot;DivCheckBox&quot;]</value>
+      <webElementGuid>3fff29f7-64de-4875-8003-701dee2325ab</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divMainDashboard']/div/table/tbody/tr/td[7]/div/label/div/div</value>
+      <webElementGuid>e3f5dba7-9763-4cac-acb5-477d6e22f6cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kesalahan Manusia'])[1]/following::div[3]</value>
+      <webElementGuid>a2799642-b1f7-4008-ae7d-587e5d10bdea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Gudang Dokumen Brins Mampang'])[1]/following::div[3]</value>
+      <webElementGuid>9a804fd3-90dd-4b30-8fd0-a61e5c7dcfbd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rak BDG'])[2]/preceding::div[1]</value>
+      <webElementGuid>410ee49a-2d0a-47b6-9641-d6621ce57cd3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='BDG'])[2]/preceding::div[1]</value>
+      <webElementGuid>7d389d36-eeaa-4c33-a414-be6408f9ca9b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//label/div/div</value>
+      <webElementGuid>7f38b2e2-ac7d-4dac-9d44-569569eac910</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

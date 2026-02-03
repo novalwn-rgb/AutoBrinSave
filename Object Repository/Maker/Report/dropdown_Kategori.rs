@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value>//ng-select[@name='Category']</value>
+         <value>//select[@id='selectCategory']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -18,7 +18,7 @@
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//ng-select[@name='Category']</value>
-      <webElementGuid>73a67932-4718-4c0e-a925-b2f2fc9a50d0</webElementGuid>
+      <value>//select[@id='selectCategory']</value>
+      <webElementGuid>9eaa441e-dafa-464c-93ca-1913114382d7</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
    <description></description>
-   <name>Opsi_PilihTanggal</name>
+   <name>BtnReject</name>
    <tag></tag>
-   <elementGuidId>62bf7c34-4e1a-4a06-9e00-64be1758f7aa</elementGuidId>
+   <elementGuidId>eac6a760-6f12-4d61-b409-25a8e222ffae</elementGuidId>
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value>//mat-calendar//div[contains(@class, 'mat-calendar-body-cell-content') and text()=' 28 ']</value>
+         <value>//input[@name='buttonReject']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -18,7 +18,7 @@
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//mat-calendar//div[contains(@class, 'mat-calendar-body-cell-content') and text()=' 28 ']</value>
-      <webElementGuid>ae3d98f0-8d9e-4c37-991f-0bc7be46bd0a</webElementGuid>
+      <value>//input[@name='buttonReject']</value>
+      <webElementGuid>934a0e42-318c-4a26-8e29-ba16bbf0f310</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

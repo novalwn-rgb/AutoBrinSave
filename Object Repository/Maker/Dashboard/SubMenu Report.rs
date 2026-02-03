@@ -19,6 +19,6 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//a[text()='Report']</value>
-      <webElementGuid>69aec7e6-4fa3-4676-93e2-9de4db3cade0</webElementGuid>
+      <webElementGuid>04871d51-ebc5-4c30-8a2e-14d5f40e8d29</webElementGuid>
    </webElementProperties>
 </WebElementEntity>

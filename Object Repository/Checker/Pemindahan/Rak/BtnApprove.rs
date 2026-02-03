@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>BtnApprove</name>
+   <tag></tag>
+   <elementGuidId>d325cc3f-4622-4355-b20c-96fe77c1f3b2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@name='buttonApprove']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@name='buttonApprove']</value>
+      <webElementGuid>bf6b7e47-3ff5-4374-841a-f199b0d4afbe</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

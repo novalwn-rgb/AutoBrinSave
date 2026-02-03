@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>BtnReject</name>
+   <tag></tag>
+   <elementGuidId>1cab0333-d012-4b82-be0b-4fc1e3542f80</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@name='buttonReject']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@name='buttonReject']</value>
+      <webElementGuid>a4034c57-8194-4f80-a7b7-9dbe681b0d94</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
